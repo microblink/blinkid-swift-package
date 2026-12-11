@@ -44,8 +44,8 @@ let package = Package(name: "BlinkID",
                       targets: [
                         .binaryTarget(
                             name: "BlinkID",
-                            url: "https://github.com/BlinkID/blinkid-ios/releases/download/v8002.0.2/BlinkID.xcframework.zip",
-                            checksum: "4ea992740ac2ae8d37f8f3c8c389563ddb8e97fcd8e0ff500417d94a467eff54")
+                            url: "https://github.com/microblink/blinkid-ios/releases/download/v8002.0.3/BlinkID.xcframework.zip",
+                            checksum: "982056afe96230cfe4b68165853ca727367f8428a18b765ad6a48b6562a55fc9")
                       ],
                       swiftLanguageModes: [.v5]
 )
